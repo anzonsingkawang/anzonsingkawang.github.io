@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANZON SINGKAWANG</title>
+<link rel="icon" type="image/png" href="../icons/atlas.png">
+<link rel="apple-touch-icon" href="../icons/atlas.png">
+<meta name="theme-color" content="#0f172a">
+<style>
+  html, body { margin: 0; height: 100%; background: #0f172a; overflow: hidden; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  #msg { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; padding: 24px;
+         font: 15px/1.6 system-ui, sans-serif; color: #e2e8f0; text-align: center; }
+</style>
+<script src="../apps.js"></script>
+</head>
+<body>
+<div id="msg"></div>
+<iframe id="app" allow="clipboard-read; clipboard-write; web-share; fullscreen"></iframe>
+<script>
+  var a = (window.APPS || {})['atlas'];
+  if (!a || !/^https:\/\/script\.google\.com\//.test(a.url)) {
+    var m = document.getElementById('msg');
+    m.style.display = 'flex';
+    m.textContent = 'Link aplikasi "atlas" belum diisi di file apps.js.';
+    document.getElementById('app').remove();
+  } else {
+    document.title = a.nama;
+    var f = document.getElementById('app');
+    f.title = a.nama;
+    f.src = a.url + location.search;
+  }
+</script>
+</body>
+</html>
