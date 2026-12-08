@@ -11,5 +11,6 @@ var APPS = {
   reminder:    { nama: 'AXIS CALL REMINDER',          url: 'https://script.google.com/macros/s/AKfycbzJD_03Qh4XJ4oXOfrWy3PH1-d_wnkPJFwaZcjYRF6hFr6N-oQjRcSLx8tLHRGN7Bdw/exec' },
   appointment: { nama: 'AXIS APPOINTMENT',            url: 'https://script.google.com/macros/s/AKfycbzPKVnFd0x2h-cJJA7I7bJ4d5fppw0UgQsYPqdOo4mIckgCO6x0JqgS19UhHIKBAXvV/exec' },
   signal:      { nama: 'SIGNAL',                      url: 'https://script.google.com/macros/s/AKfycbwCi-tiAlaCX9uaQZAvwv2cZrAt1nI0dj8dRwibR8LQbOQWwXfGw6N9IcvpeWO4BNQ9/exec' },
+  pilar:       { nama: 'PILAR',                       url: 'https://script.google.com/macros/s/AKfycbw2df6JQg9-igu5EWpCdS6qI7XVy0pGgmHT7HhBISLlrhwNWHnEY1H8j9PUrqMZGxqhIg/exec' },
   struktur:    { nama: 'STRUKTUR ORGANISASI',         url: 'https://script.google.com/macros/s/AKfycbwdc74XDyCzj-_SuXKR3hGkjOjpE0KmOrgyx0xBrnhY33ExrnfSg6SXMgF5p3w4Ae9EOg/exec' }
 };
