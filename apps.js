@@ -14,5 +14,6 @@ var APPS = {
   pilar:       { nama: 'PILAR',                       url: 'https://script.google.com/macros/s/AKfycbw2df6JQg9-igu5EWpCdS6qI7XVy0pGgmHT7HhBISLlrhwNWHnEY1H8j9PUrqMZGxqhIg/exec' },
   struktur:    { nama: 'STRUKTUR ORGANISASI',         url: 'https://script.google.com/macros/s/AKfycbwdc74XDyCzj-_SuXKR3hGkjOjpE0KmOrgyx0xBrnhY33ExrnfSg6SXMgF5p3w4Ae9EOg/exec' },
   apex:        { nama: 'APEX',          url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec' },
-  faktur:      { nama: 'UPLOAD FAKTUR', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=upload' }
+  faktur:      { nama: 'UPLOAD FAKTUR', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=upload' },
+  sa:          { nama: 'SA DASHBOARD',  url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=sa' }
 };
