@@ -16,5 +16,6 @@ var APPS = {
   apex:        { nama: 'APEX',          url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec' },
   faktur:      { nama: 'UPLOAD FAKTUR', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=upload' },
   sa:          { nama: 'SA DASHBOARD',  url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=sa' },
-  os:          { nama: 'WO OUTSTANDING', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=os' }
+  os:          { nama: 'WO OUTSTANDING', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=os' },
+  saku:        { nama: 'SAKU',   url: 'https://script.google.com/macros/s/AKfycbywkr5feDcTt0IIkBWXesQdXYjnaYUiZN7HkLBkjiQljUz9Jn5dvColBz1c1FczF_zDww/exec' }
 };
