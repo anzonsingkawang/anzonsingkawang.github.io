@@ -17,5 +17,6 @@ var APPS = {
   faktur:      { nama: 'UPLOAD FAKTUR', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=upload' },
   sa:          { nama: 'SA DASHBOARD',  url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=sa' },
   os:          { nama: 'WO OUTSTANDING', url: 'https://script.google.com/macros/s/AKfycbzbNm9eNh2ow7yUujm6ODzrG_8Mn6rgLIezMcjSzNkXUocM0g89UH4a9o3CClkOlYq1Vg/exec?p=os' },
-  saku:        { nama: 'SAKU',   url: 'https://script.google.com/macros/s/AKfycbywkr5feDcTt0IIkBWXesQdXYjnaYUiZN7HkLBkjiQljUz9Jn5dvColBz1c1FczF_zDww/exec' }
+  saku:        { nama: 'SAKU',   url: 'https://script.google.com/macros/s/AKfycbywkr5feDcTt0IIkBWXesQdXYjnaYUiZN7HkLBkjiQljUz9Jn5dvColBz1c1FczF_zDww/exec' },
+  estimasi: { nama: 'ADDITIONAL ESTIMATION', url: 'https://script.google.com/macros/s/AKfycbySHMRl3BO6NJWLNyN8PcFBf5vslmlQ4lUs3sdWytIxhETmfmA4t0NP1zKyWfporduRMQ/exec' }
 };
